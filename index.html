@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff5f8">
+<title>For Harshini — A Day Made for You</title>
+<style>
+:root{--rose:#d77d9f;--rose2:#b95d82;--blush:#f8dce6;--pale:#fff5f8;--cream:#fffdfd;--ink:#684653;--muted:#987985;--gold:#c6a16a;--line:#f0d9e1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 5%,#fff 0,transparent 40%),linear-gradient(145deg,#fff8fa,#fcebf1 55%,#fff7f9);color:var(--ink);font-family:Arial,Helvetica,sans-serif;min-height:100vh}
+button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d77d9f;outline-offset:3px}
+.top{position:sticky;top:0;z-index:20;background:#fffafce8;backdrop-filter:blur(14px);border-bottom:1px solid #f4e2e9;padding:10px max(10px,env(safe-area-inset-right))}.nav{max-width:980px;margin:auto;display:flex;justify-content:center;gap:5px;flex-wrap:wrap}.nav button{border:0;background:transparent;color:#987985;border-radius:22px;padding:9px 12px;font-size:.78rem}.nav button.active,.nav button:hover{background:#f6dce6;color:#9e4f70}
+main{max-width:940px;margin:auto;padding:22px 17px 70px}.page{display:none;animation:fade .5s ease}.page.active{display:block}@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.hero{min-height:76vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden;padding:45px 10px}.eyebrow{font-size:.67rem;letter-spacing:.23em;text-transform:uppercase;color:var(--rose2)}h1,h2,h3,.serif{font-family:Georgia,'Times New Roman',serif;font-weight:400}h1{font-size:clamp(3.1rem,11vw,6.7rem);line-height:.98;color:#bd6b8c;margin:18px 0}h2{font-size:clamp(2.1rem,7vw,3.6rem);color:#b96787;text-align:center;margin:10px 0 15px}h3{color:#b96787}p{color:var(--muted);line-height:1.8}.lead{max-width:530px;font-family:Georgia,serif;font-size:1.12rem}.small{font-size:.76rem}.decor{position:absolute;color:#d78ba7;opacity:.52;pointer-events:none;animation:drift 7s ease-in-out infinite}.d1{left:7%;top:13%;font-size:2.3rem}.d2{right:8%;top:20%;font-size:2.7rem;animation-delay:1.5s}.d3{left:15%;bottom:12%;font-size:1.8rem;animation-delay:2s}.d4{right:13%;bottom:13%;font-size:1.7rem;animation-delay:.8s}@keyframes drift{50%{transform:translateY(-15px) rotate(10deg)}}
+.btn{border:0;border-radius:30px;padding:13px 22px;background:linear-gradient(120deg,#e9a8bf,#cc7194);color:white;box-shadow:0 9px 24px #c16c8d30}.btn.light{background:#fff;color:#ad5d7e;border:1px solid #edcbd8;box-shadow:none}.btnrow{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:22px 0}.panel{background:#ffffffd9;border:1px solid var(--line);border-radius:25px;padding:clamp(18px,4vw,30px);box-shadow:0 18px 48px #9c567014}.section{text-align:center;margin:25px 0 28px}.section p{max-width:620px;margin:8px auto}
+.count{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:23px 0}.unit{min-width:69px;padding:13px 10px;background:#fff;border:1px solid #f1dbe4;border-radius:17px;box-shadow:0 8px 22px #a65d7610}.unit b{display:block;font-size:1.65rem;font-weight:400;color:#bd6b8c;font-family:Georgia,serif}.unit span{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:#a48791}
+.rule{height:1px;background:linear-gradient(90deg,transparent,#edcbd8,transparent);margin:24px 0}.quote{font-family:Georgia,serif;font-size:1.1rem;color:#a95d7d;text-align:center}
+.envelope-stage{display:grid;place-items:center;min-height:365px}.envelope{position:relative;width:min(320px,83vw);height:210px;border:0;background:transparent;perspective:900px;margin:25px auto}.envbase{position:absolute;inset:0;border-radius:8px;background:#f1b8cc;box-shadow:0 18px 35px #a95d7d2b;overflow:hidden}.envbase:before,.envbase:after{content:"";position:absolute;bottom:0;width:0;height:0;border-style:solid;z-index:2}.envbase:before{left:0;border-width:0 160px 116px 0;border-color:transparent transparent #e89db7 transparent}.envbase:after{right:0;border-width:116px 160px 0 0;border-color:#efadc2 transparent transparent transparent}.flap{position:absolute;top:0;left:0;width:0;height:0;border-left:160px solid transparent;border-right:160px solid transparent;border-top:123px solid #f8d6e1;transform-origin:top;transition:transform .8s;z-index:4}.seal{position:absolute;z-index:5;left:50%;top:53%;transform:translate(-50%,-50%);width:47px;height:47px;border-radius:50%;background:#bd6689;color:white;display:grid;place-items:center;font-size:1.35rem;box-shadow:0 5px 14px #8d42602b;transition:opacity .3s}.letter{position:absolute;z-index:3;left:7%;right:7%;bottom:7px;height:174px;background:#fffdfd;border-radius:7px;padding:14px 16px;overflow:auto;transition:transform .9s .15s}.letter .letterbody{text-align:left;font-family:Georgia,serif;font-size:.9rem;line-height:1.7;color:#795363;white-space:pre-line}.envelope.open .flap{transform:rotateX(180deg);z-index:1}.envelope.open .letter{transform:translateY(-135px);z-index:6}.envelope.open .seal{opacity:0}.hint{text-align:center;font-size:.82rem}
+.memorygrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin-top:20px}.polaroid{background:white;padding:10px 10px 16px;box-shadow:0 9px 26px #99516c20;transform:rotate(var(--tilt));border:1px solid #f4e8ed}.polaroid img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:#f9e3eb}
+.photo-grid{align-items:start;margin:0 auto 28px}
+.photo-grid .polaroid{margin:0;min-width:0}
+.photo-grid .polaroid img{aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.couple-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px}
+.couple-grid .polaroid img{aspect-ratio:4/3}
+.solo-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px}
+.photo-grid .caption{font-size:.9rem;min-height:34px}
+@media(max-width:430px){.couple-grid,.solo-grid{gap:11px}.photo-grid .polaroid{padding:7px 7px 12px}.photo-grid .caption{font-size:.8rem}}
+.polaroid .caption{font: .95rem Georgia,serif;color:#9d5c79;text-align:center;padding:10px 3px 0;min-height:36px;outline:none}.upload{display:inline-flex;align-items:center;gap:8px}
+.player{max-width:480px;margin:25px auto;text-align:center}.record{height:174px;width:174px;border-radius:50%;margin:17px auto 22px;background:radial-gradient(circle,#fff 0 8%,#d889a6 9% 14%,#f5d3df 15% 39%,#c96e91 40% 43%,#f0bfd0 44%);display:grid;place-items:center;box-shadow:0 12px 32px #b9678738}.record.spin{animation:spin 8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}input[type=range]{width:100%;accent-color:#c96e91}.audioctrl{display:flex;justify-content:center;align-items:center;margin:14px}.play{height:54px;width:54px;border:0;border-radius:50%;background:#d889a6;color:#fff;font-size:1.2rem}
+.final{text-align:center;padding:38px 18px;overflow:hidden}.cake{font-size:5rem;display:block;margin:16px}.finalwish{font:clamp(1.4rem,4vw,2rem) Georgia,serif;color:#b96787}.sprinkle{position:fixed;top:-25px;z-index:50;pointer-events:none;animation:fall linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(620deg);opacity:.15}}
+footer{text-align:center;color:#b28c9c;font-size:.73rem;padding:28px 10px}
+@media(max-width:520px){.nav{gap:1px}.nav button{padding:8px 9px;font-size:.7rem}.hero{min-height:70vh}.unit{min-width:63px}.panel{border-radius:20px}.envelope{transform:scale(.91)}}
+</style>
+</head>
+<body>
+<header class="top"><nav class="nav" aria-label="Birthday pages">
+<button class="active" data-page="home">Home ♡</button><button data-page="letter">Letter</button><button data-page="memories">Memories</button><button data-page="music">Our song</button><button data-page="wish">Final wish</button>
+</nav></header>
+<main>
+<section class="page active" id="home"><div class="hero">
+<span class="decor d1">✿</span><span class="decor d2">♡</span><span class="decor d3">✧</span><span class="decor d4">❀</span>
+<div class="eyebrow">A little world made just for you</div>
+<h1>A Day Made<br>For Harshini</h1>
+<p class="lead">For my Yumi — a little collection of memories, words and wishes, made with care. ♡</p>
+<div class="count" id="countdown"><div class="unit"><b>--</b><span>Days</span></div><div class="unit"><b>--</b><span>Hours</span></div><div class="unit"><b>--</b><span>Minutes</span></div><div class="unit"><b>--</b><span>Seconds</span></div></div>
+<p class="small" id="countlabel">Counting down to 7 February 2027 · 07.02.2027</p>
+<div class="btnrow"><button class="btn" onclick="go('letter')">Open your little surprise →</button></div>
+<p class="small">உனக்காக, அன்புடன். ♡</p>
+</div></section>
+
+<section class="page" id="letter"><div class="section"><div class="eyebrow">A note from the heart</div><h2>Dear Yumi ♡</h2><p>There are some things that are easier to write than to say. This little letter is one of them.</p></div>
+<div class="panel"><div class="envelope-stage"><div><button class="envelope" id="envelope" onclick="toggleEnvelope()" aria-label="Open or close the birthday letter"><div class="envbase"></div><div class="letter"><div class="eyebrow" style="margin-bottom:8px">To my favourite person</div><div class="letterbody" id="letterbody"></div></div><div class="flap"></div><div class="seal">♡</div></button><p class="hint" id="envhint">Tap the envelope to open your letter · மீண்டும் தொட்டால் மூடலாம்</p></div></div></div>
+<div class="btnrow"><button class="btn light" onclick="go('memories')">Next: our memories →</button></div>
+</section>
+
+<section class="page" id="memories"><div class="section"><div class="eyebrow">Little moments, forever favourites</div><h2>Our Memories</h2><p>A little collection of moments worth keeping close. ♡</p></div>
+<div class="section"><div class="eyebrow">Together</div><h2 style="font-size:2.2rem">You & Me ♡</h2><p>Two people, one collection of lovely memories.</p></div>
+<div class="memorygrid photo-grid couple-grid" id="couplegallery">
+<figure class="polaroid"><img src="images/couple-01.jpg" alt="Harshini and her partner together outdoors" loading="lazy"><figcaption class="caption">A favourite moment together ♡</figcaption></figure>
+<figure class="polaroid"><img src="images/couple-02.jpg" alt="Harshini and her partner taking a selfie together" loading="lazy"><figcaption class="caption">One for the memory book ✨</figcaption></figure>
+</div>
+<div class="section solo-heading"><div class="eyebrow">A little spotlight</div><h2 style="font-size:2.2rem">Just Yumi ♡</h2><p>Four little snapshots of the birthday girl.</p></div>
+<div class="memorygrid photo-grid solo-grid" id="yumigallery">
+<figure class="polaroid"><img src="images/yumi-01.jpg" alt="Harshini portrait in a pink outfit" loading="lazy"><figcaption class="caption">A soft little moment ♡</figcaption></figure>
+<figure class="polaroid"><img src="images/yumi-02.jpg" alt="Harshini selfie" loading="lazy"><figcaption class="caption">A favourite smile ✿</figcaption></figure>
+<figure class="polaroid"><img src="images/yumi-03.jpg" alt="Harshini standing in a purple and yellow traditional outfit" loading="lazy"><figcaption class="caption">A day to remember ✨</figcaption></figure>
+<figure class="polaroid"><img src="images/yumi-04.jpg" alt="Harshini portrait in a purple and yellow traditional outfit" loading="lazy"><figcaption class="caption">Beautiful memories, always ♡</figcaption></figure>
+</div>
+<div class="panel" style="margin-top:30px"><div class="section"><div class="eyebrow">More memories</div><h2 style="font-size:1.8rem">Add another photo</h2><p>You can still add extra pictures from your phone while previewing the page.</p></div><div class="btnrow"><label class="btn light upload">＋ Add photos from phone<input id="photos" type="file" accept="image/*" multiple hidden></label></div><div class="memorygrid" id="gallery"><div class="quote" style="grid-column:1/-1">Your extra memories will appear here ♡</div></div><p class="small" style="text-align:center">Extra photos chosen here are temporary in the browser preview. The six photos above are already built into the website.</p></div>
+<div class="btnrow"><button class="btn light" onclick="go('music')">Next: our song →</button></div></section>
+
+<section class="page" id="music"><div class="section"><div class="eyebrow">A melody for this moment</div><h2>Our Little Song</h2><p>A little song that reminds me of you, Yumi. ♡</p></div>
+<div class="panel player"><div class="record" id="record"><span style="font-size:2.2rem;color:#fff">♡</span></div><h3>her — JVKE</h3><p class="small">A song picked for you, Yumi ♡</p>
+<div style="width:100%;max-width:520px;margin:18px auto 10px;border-radius:16px;overflow:hidden"><iframe title="her by JVKE on Spotify" style="border-radius:16px;display:block;width:100%;height:152px;border:0" src="https://open.spotify.com/embed/album/5KoCmD5XRyOzslD6isdIDf?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div>
+<p class="small">Tap play in the Spotify player above. If it doesn't load, <a href="https://open.spotify.com/album/5KoCmD5XRyOzslD6isdIDf" target="_blank" rel="noopener">open the song on Spotify</a>.</p>
+<div class="divider" style="margin:24px auto"></div>
+<h3 style="font-size:1.05rem">Or play your own audio</h3><p class="small">You can still choose an audio file saved on your phone.</p>
+<label class="btn light upload">Choose audio<input id="audiofile" type="file" accept="audio/*" hidden></label><audio id="audio" preload="metadata"></audio><div style="margin-top:22px"><input id="seek" type="range" min="0" max="100" value="0" aria-label="Song position"></div><div class="small" style="display:flex;justify-content:space-between"><span id="elapsed">0:00</span><span id="total">0:00</span></div><div class="audioctrl"><button class="play" id="play" aria-label="Play or pause">▶</button></div><p class="small">The selected audio plays only after you press play.</p></div>
+<div class="btnrow"><button class="btn light" onclick="go('wish')">One last surprise →</button></div></section>
+
+<section class="page" id="wish"><div class="section"><div class="eyebrow">A wish, wrapped in love</div><h2>Make a wish, Yumi</h2></div><div class="panel final"><span class="cake">🎂</span><div class="eyebrow">07 · 02 · 2027</div><p class="finalwish">Happy Birthday, my world.</p><h2 style="font-size:clamp(2rem,7vw,3rem)">HARSHINI ♡</h2><p id="finalmessage">Happy Birthday my world and I love you 💗</p><p class="quote">உன் வாழ்க்கை முழுவதும் மகிழ்ச்சியும் அமைதியும் அழகான நினைவுகளும் நிறைந்திருக்கட்டும்.</p><button class="btn" onclick="celebrate()">A little birthday magic ✨</button><p class="small" id="magictext">Made with care, just for you. ♡</p></div><div class="btnrow"><button class="btn light" onclick="go('home')">↶ Start again</button></div></section>
+</main><footer>For Harshini · From someone who cares about you ♡</footer>
+
+<script>
+const STORY = `I first saw you at your school, and honestly, I never imagined that I would fall in love with you one day.
+
+Whenever I talked to you, I felt so comfortable and safe. I could be myself around you without worrying about anything. Nobody had ever really taken the time to ask about me or how I was feeling, but you did. You were the first person to make me feel heard and understood, and that meant more to me than you know.
+
+As time went by, I slowly realised that I had fallen for you without even knowing when it happened. I don't think I can ever explain how much I love you or how special you are to me.
+
+I know we might have difficult days, misunderstandings and arguments, but I don't want to give up on what we have. I want to stay, understand you, and work through things together.
+
+I've never really had someone who made me feel so understood and appreciated. With you, I feel something different. You're so special to me, and I hope we keep choosing kindness, honesty and understanding, even on difficult days.
+
+You'll always be my favourite person. I want to keep working towards a good future, and one day, when I'm ready, I hope to come to your home and ask your family for your hand in marriage.
+
+I want to work towards making that dream come true, one step at a time. You're such a special part of my world, and I'm grateful for every moment we share.
+
+I love you more than words could ever explain. 💗`;
+
+document.getElementById('letterbody').textContent=STORY;
+function go(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>go(b.dataset.page)));
+const target=new Date('2027-02-07T00:00:00+05:30').getTime();
+function tick(){let d=target-Date.now();if(d<=0){document.getElementById('countdown').innerHTML='<div class="unit"><b>♡</b><span>It is your day</span></div>';document.getElementById('countlabel').textContent='Happy Birthday, Harshini! இனிய பிறந்தநாள் வாழ்த்துகள்!';return;}let v=[Math.floor(d/86400000),Math.floor(d/3600000)%24,Math.floor(d/60000)%60,Math.floor(d/1000)%60],labels=['Days','Hours','Minutes','Seconds'];document.getElementById('countdown').innerHTML=v.map((x,i)=>`<div class="unit"><b>${String(x).padStart(2,'0')}</b><span>${labels[i]}</span></div>`).join('');}
+tick();setInterval(tick,1000);
+function toggleEnvelope(){let e=document.getElementById('envelope');e.classList.toggle('open');document.getElementById('envhint').textContent=e.classList.contains('open')?'A little note, just for you ♡':'Tap the envelope to open your letter · மீண்டும் தொட்டால் மூடலாம்';}
+document.getElementById('photos').addEventListener('change',e=>{let files=[...e.target.files];let g=document.getElementById('gallery');if(g.querySelector('.quote'))g.innerHTML='';files.forEach((f,i)=>{if(!f.type.startsWith('image/'))return;let card=document.createElement('div');card.className='polaroid';card.style.setProperty('--tilt',`${i%2?1.5:-1.5}deg`);let im=document.createElement('img');im.src=URL.createObjectURL(f);im.alt='A shared memory';let cap=document.createElement('div');cap.className='caption';cap.contentEditable='true';cap.textContent='A favourite memory ♡';cap.setAttribute('aria-label','Edit photo caption');card.append(im,cap);g.append(card);});e.target.value='';});
+const audio=document.getElementById('audio');
+document.getElementById('audiofile').addEventListener('change',e=>{let f=e.target.files[0];if(!f)return;if(audio.src)URL.revokeObjectURL(audio.src);audio.src=URL.createObjectURL(f);audio.load();document.getElementById('songname').textContent=f.name.replace(/\.[^.]+$/,'');document.getElementById('songstatus').textContent='Ready when you are ♡';});
+document.getElementById('play').addEventListener('click',async()=>{if(!audio.src){document.getElementById('songstatus').textContent='Choose an audio file first.';return;}if(audio.paused){try{await audio.play()}catch(e){document.getElementById('songstatus').textContent='This audio file could not be played.'}}else audio.pause();});
+audio.addEventListener('play',()=>{document.getElementById('play').textContent='Ⅱ';document.getElementById('record').classList.add('spin');document.getElementById('songstatus').textContent='Now playing ♡';});
+audio.addEventListener('pause',()=>{document.getElementById('play').textContent='▶';document.getElementById('record').classList.remove('spin');});
+function timefmt(n){return Number.isFinite(n)?`${Math.floor(n/60)}:${String(Math.floor(n%60)).padStart(2,'0')}`:'0:00';}
+audio.addEventListener('loadedmetadata',()=>document.getElementById('total').textContent=timefmt(audio.duration));
+audio.addEventListener('timeupdate',()=>{document.getElementById('elapsed').textContent=timefmt(audio.currentTime);document.getElementById('seek').value=audio.duration?audio.currentTime/audio.duration*100:0;});
+document.getElementById('seek').addEventListener('input',e=>{if(audio.duration)audio.currentTime=Number(e.target.value)/100*audio.duration;});
+function celebrate(){let chars=['♡','✿','✧','❀','♥'];for(let i=0;i<65;i++){let s=document.createElement('span');s.className='sprinkle';s.textContent=chars[Math.floor(Math.random()*chars.length)];s.style.left=Math.random()*100+'vw';s.style.color=['#d77d9f','#e9abc0','#c6a16a','#f2cbd8'][Math.floor(Math.random()*4)];s.style.fontSize=(14+Math.random()*18)+'px';s.style.animationDuration=(3+Math.random()*3)+'s';document.body.append(s);setTimeout(()=>s.remove(),6500);}document.getElementById('magictext').textContent='இனிய பிறந்தநாள் வாழ்த்துகள், Yumi! Happy Birthday, my world. 💗';}
+</script>
+</body></html>
